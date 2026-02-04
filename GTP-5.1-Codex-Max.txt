@@ -1,0 +1,56 @@
+Built a draggable weekly planner UI with backlog, per-day columns, completion toggles, and live weekly summary stats (src/App.tsx, src/App.css, src/index.css). Added date utilities exports for testing plus polished typography/gradients and clear pill/legend cues.
+
+Testing and tooling: added Vitest + Testing Library unit coverage (src/App.test.tsx), Playwright E2E (tests/calendar.spec.ts), shared setup (vitest.setup.ts), and config updates (vite.config.ts, playwright.config.ts). Playwright drag/drop now uses a manual DataTransfer dispatch for reliability.
+
+Commands run:
+
+npm install
+npx playwright install chromium
+npm run test (Vitest) ✅
+npm run test:e2e (Playwright) ✅
+Dev server smoke: node --input-type=module -e "import { createServer } from 'vite'; ... }" → started at http://localhost:4173/, then stopped after 3s.
+Next steps: npm run dev -- --host --port 4173 to work locally; npm run test / npm run test:e2e to re-verify.
+
+9 files changed
++889
+-104
+
+Undo
+
+View all changes
+package.json
++12
+-2
+
+playwright.config.ts
++28
+-0
+
+App.css
++336
+-27
+
+App.test.tsx
++91
+-0
+
+App.tsx
++358
+-25
+
+index.css
++20
+-50
+
+calendar.spec.ts
++37
+-0
+
+vite.config.ts
++6
+-0
+
+vitest.setup.ts
++1
+-0
+
